@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/* =========================================================
+   Tru Best Bond Cleaning Brisbane — Design Tokens (OKLCH)
+   Primary: Deep Navy Blue
+   Accent: Bright Green
+   ========================================================= */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque[opsz,wdth,wght].woff2")
+    format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    /* Navy blue primary */
+    --primary: 0.32 0.1 255;
+    --primary-foreground: 1 0 0;
+
+    /* Green accent */
+    --accent: 0.72 0.17 148;
+    --accent-foreground: 0.15 0.05 255;
+
+    /* Backgrounds */
+    --background: 0.98 0.003 250;
+    --foreground: 0.18 0.06 258;
+
+    /* Card */
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.06 258;
+
+    /* Popover */
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.06 258;
+
+    /* Secondary (light blue tint) */
+    --secondary: 0.93 0.02 255;
+    --secondary-foreground: 0.32 0.1 255;
+
+    /* Muted */
+    --muted: 0.93 0.01 250;
+    --muted-foreground: 0.55 0.04 258;
+
+    /* Destructive */
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 1 0 0;
+
+    /* Borders & inputs */
+    --border: 0.88 0.02 255;
+    --input: 0.88 0.02 255;
+    --ring: 0.32 0.1 255;
+
+    /* Border radius */
+    --radius: 0.5rem;
+
+    /* Charts */
+    --chart-1: 0.65 0.17 255;
+    --chart-2: 0.72 0.17 148;
+    --chart-3: 0.55 0.15 200;
+    --chart-4: 0.8 0.14 60;
+    --chart-5: 0.65 0.2 30;
+
+    /* Sidebar */
+    --sidebar: 0.32 0.1 255;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.72 0.17 148;
+    --sidebar-primary-foreground: 0.15 0.05 255;
+    --sidebar-accent: 0.4 0.12 255;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.42 0.1 255;
+    --sidebar-ring: 0.72 0.17 148;
+  }
+
+  * {
+    border-color: oklch(var(--border));
+  }
+
+  body {
+    background-color: oklch(var(--background));
+    color: oklch(var(--foreground));
+    font-family: "General Sans", system-ui, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    color: oklch(var(--foreground));
+  }
+}
+
+/* Custom utilities */
+.hero-gradient {
+  background: linear-gradient(
+    135deg,
+    oklch(0.22 0.1 255 / 0.97) 0%,
+    oklch(0.32 0.12 258 / 0.95) 50%,
+    oklch(0.28 0.08 240 / 0.98) 100%
+  );
+}
+
+.green-gradient {
+  background: linear-gradient(
+    135deg,
+    oklch(0.65 0.18 148) 0%,
+    oklch(0.72 0.17 148) 100%
+  );
+}
+
+.section-gradient {
+  background: linear-gradient(
+    180deg,
+    oklch(0.98 0.003 250) 0%,
+    oklch(0.95 0.01 255) 100%
+  );
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px oklch(0.32 0.1 255 / 0.15);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
