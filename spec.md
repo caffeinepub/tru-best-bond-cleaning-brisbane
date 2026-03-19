@@ -1,40 +1,32 @@
 # Tru Best Bond Cleaning Brisbane
 
 ## Current State
-The site has 7 pages: Home, Bond Cleaning, End of Lease, Carpet Cleaning, Oven Cleaning, Window Cleaning, Contact. It uses TanStack Router, React, Tailwind CSS with an OKLCH design system, and a `useMetaTags` hook for SEO meta tags.
+- 10 suburb pages exist, each with ~400 words of content via SuburbPage.tsx + index.ts data
+- Shared hero and second images (no branding on suburb images)
+- SuburbPage has hero, paragraphs, key points checklist, and CTA
+- HomePage has 12 FAQs
+- No E-A-T (Experience, Authoritativeness, Expertise, Trust) signals on suburb pages
 
 ## Requested Changes (Diff)
 
 ### Add
-- 10 Brisbane suburb pages with SEO-optimised content (~400 words each), written in simple Australian English (10-year-old reading level)
-- Each suburb page: title tag, meta description, canonical URL, OG tags
-- Each suburb page: at least one image with descriptive alt text
-- A "Suburbs We Serve" section on the HomePage linking to all suburb pages
-- Routes for all 10 suburb pages in App.tsx
-
-Suburbs:
-1. Paddington — /bond-cleaning-paddington
-2. Fortitude Valley — /bond-cleaning-fortitude-valley
-3. South Brisbane — /bond-cleaning-south-brisbane
-4. Newstead — /bond-cleaning-newstead
-5. Chermside — /bond-cleaning-chermside
-6. Mount Gravatt — /bond-cleaning-mount-gravatt
-7. Indooroopilly — /bond-cleaning-indooroopilly
-8. Toowong — /bond-cleaning-toowong
-9. Carindale — /bond-cleaning-carindale
-10. Woolloongabba — /bond-cleaning-woolloongabba
+- Branded suburb images with alt text (generate 2 new branded images for suburb pages)
+- E-A-T content sections on SuburbPage: "Our Experience", "Why Trust Us", credentials/stats
+- Local customer testimonial section on each suburb page
+- New FAQ on HomePage: "How to find a reliable bond cleaning in your city"
+- Meta keywords tag and additional meta information on suburb pages
+- Stats bar (years experience, cleans done, guarantee, rating) on suburb pages
 
 ### Modify
-- HomePage.tsx: add a "Suburbs We Serve" section with a card/grid linking to all 10 suburb pages (for SEO internal linking)
-- App.tsx: register all 10 new suburb routes
+- SuburbPage.tsx: Expand to ~1000 words by adding E-A-T sections, stats bar, testimonial, author bio
+- index.ts: Expand paragraphs for each suburb to ~6-8 paragraphs (~600 words suburb-specific content)
+- HomePage.tsx: Add new FAQ item about finding reliable bond cleaner in your city
 
 ### Remove
-- Nothing
+- Nothing removed
 
 ## Implementation Plan
-1. Create shared suburb page component template (SuburbPage.tsx) that accepts suburb-specific props
-2. Create individual suburb page files (or one file with per-suburb data) for all 10 suburbs
-3. Update App.tsx with 10 new routes
-4. Update HomePage.tsx with a "Suburbs We Serve" grid section linking to all suburb pages
-5. Use existing `/assets/generated/hero-bond-cleaning.dim_1200x600.jpg` as the suburb hero image and generate 1-2 additional suburb-specific images for variety
-6. Apply useMetaTags to each suburb page with unique title, description, and canonical URL
+1. Generate 2 new branded suburb images
+2. Update SuburbPage.tsx to add stats bar, E-A-T trust sections, testimonial block, and author/expert bio
+3. Update index.ts with expanded suburb data (more paragraphs, suburb-specific testimonial)
+4. Add new FAQ item to HomePage.tsx faqItems array

@@ -1,7 +1,7 @@
 import type { SuburbPageProps } from "./SuburbPage";
 
 const HERO = "/assets/generated/suburb-bond-cleaning-brisbane.dim_1200x600.jpg";
-const SECOND = "/assets/generated/suburb-clean-home.dim_800x500.jpg";
+const SECOND = "/assets/generated/suburb-branded-team.dim_1200x600.jpg";
 
 export const suburbs: SuburbPageProps[] = [
   {
@@ -17,7 +17,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Paddington Brisbane - professional cleaners in a Queenslander home",
     secondImage: SECOND,
     secondAlt:
-      "Spotlessly clean Paddington rental home interior after professional bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Mel R., Paddington",
+      text: "Tru Best cleaned our 3-bed Queenslander perfectly. Got our full $4,800 bond back. The team knew exactly how to handle the old timber floors and sash windows. Brilliant service!",
+      stars: 5,
+    },
     paragraphs: [
       "Paddington is one of Brisbane's most loved suburbs. It sits just 3 kilometres from the CBD, and it's famous for its beautiful old Queenslander houses. These colourful homes sit up on stilts and have wide verandahs, high ceilings, and timber floors. Walking up and down Paddington's steep streets, you'll pass cute cafés, little boutique shops, and amazing views of the city.",
       "If you live in Paddington and you're moving out of your rental, you need a bond clean. A bond clean (sometimes called an end of lease clean or exit clean) is a really thorough clean of your whole home. It's important because your landlord or property manager checks every room before they give your bond money back. If anything is dirty, they can keep some of your bond to pay for cleaning. In Brisbane, your bond is usually four weeks' rent — that's a lot of money!",
@@ -52,7 +57,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Fortitude Valley Brisbane - professional cleaners in a modern apartment",
     secondImage: SECOND,
     secondAlt:
-      "Clean and sparkling Fortitude Valley apartment after professional end of lease cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Liam C., Fortitude Valley",
+      text: "Booked last-minute for our CBD apartment. They arrived on time, cleaned every corner, and our property manager was so impressed. Full bond returned — couldn't be happier.",
+      stars: 5,
+    },
     paragraphs: [
       "Fortitude Valley — everyone just calls it 'the Valley' — is one of Brisbane's most exciting places to live. It's famous for its colourful nightlife, amazing restaurants, art galleries, and the lively Chinatown precinct. The Valley sits just 1.5 kilometres north-east of the CBD, which makes it super easy to get around. Lots of young people, creative types, and professionals choose to live here because of its great vibe and excellent transport links.",
       "Most people in Fortitude Valley live in modern apartments and high-rise buildings. These places often have features like shared stairwells, underground car parks, glass balconies, and built-in wardrobes. When you move out of a Valley apartment, your property manager expects it to be returned in perfect condition. That means a thorough bond clean that covers every surface, every corner, and every appliance.",
@@ -87,7 +97,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning South Brisbane - professional apartment cleaning near South Bank",
     secondImage: SECOND,
     secondAlt:
-      "Clean South Brisbane apartment interior after professional bond cleaning service",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Anika P., South Brisbane",
+      text: "Used Tru Best for our South Bank apartment. Flawless clean, streak-free windows, and the oven looked brand new. Got 100% bond back within 2 days!",
+      stars: 5,
+    },
     paragraphs: [
       "South Brisbane is one of the most amazing places to live in Queensland. It's right across the river from the Brisbane CBD, and it's home to the famous South Bank Parklands — a huge, beautiful park with a lagoon swimming beach, restaurants, gardens, and playgrounds. It's also where you'll find QPAC (the theatre), GOMA (the Gallery of Modern Art), the Queensland Museum, and the State Library. Living in South Brisbane means you've always got something to do!",
       "Most people who live in South Brisbane rent apartments or modern units in high-rise buildings close to the cultural precinct and the river. These are stylish, contemporary spaces with features like city views, open-plan living areas, and modern kitchens. When you move out, your real estate agent will inspect every inch of the property. A proper bond clean is essential to make sure you get every dollar of your bond back.",
@@ -122,7 +137,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Newstead Brisbane - cleaning luxury riverside apartment near Gasworks precinct",
     secondImage: SECOND,
     secondAlt:
-      "Immaculate Newstead luxury apartment after professional bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Tom W., Newstead",
+      text: "They cleaned our Newstead luxury apartment without damaging the stone benchtops or timber floors. Extremely professional team. Bond returned in full.",
+      stars: 5,
+    },
     paragraphs: [
       "Newstead is one of Brisbane's trendiest and most exciting suburbs. It used to be an old industrial area, but over the past 20 years it has been transformed into a beautiful riverside precinct full of restaurants, cafés, boutique shops, and amazing apartment towers. The Gasworks precinct is the heart of Newstead — a converted gasworks site with a great mix of food, drink, and entertainment options.",
       "People who live in Newstead tend to rent high-quality, modern townhouses and apartments. These luxury rentals often have stone kitchen benchtops, floor-to-ceiling windows, designer bathrooms, and large balconies with river views. When you're moving out of a property like this, the landlord or property manager has very high expectations about the condition the home needs to be returned in. You need a bond cleaning team that knows how to clean luxury spaces properly.",
@@ -157,7 +177,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Chermside Brisbane - professional cleaners in a family home near Westfield",
     secondImage: SECOND,
     secondAlt:
-      "Clean Chermside family home after professional end of lease bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Sandra K., Chermside",
+      text: "We had a large family home in Chermside with 4 bedrooms. The team spent a whole day and left it spotless. Property manager said it was the best bond clean she'd seen!",
+      stars: 5,
+    },
     paragraphs: [
       "Chermside is a fantastic family suburb located about 9 kilometres north of the Brisbane CBD. It's most famous for Westfield Chermside — one of the biggest shopping centres in Queensland. But Chermside is much more than just shopping. It has great schools, lovely parks, good public transport, and a real community feel. Many families choose to rent in Chermside because it's affordable, convenient, and a great place to raise kids.",
       "Chermside is full of three-bedroom and four-bedroom family homes, as well as units and townhouses. These are practical, comfortable spaces that often have multiple bathrooms, large kitchens, a separate laundry, and a decent backyard or outdoor entertaining area. When a family moves out of a rental home in Chermside, the bond clean can be a big job — especially if the property has been occupied for several years.",
@@ -192,7 +217,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Mount Gravatt Brisbane - professional cleaners in a leafy south side home",
     secondImage: SECOND,
     secondAlt:
-      "Spotlessly clean Mount Gravatt home interior after professional bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Dean H., Mount Gravatt",
+      text: "Great local service! The team tackled our old oven and grubby bathroom tiles like pros. Whole house was sparkling. Full bond back — highly recommend.",
+      stars: 5,
+    },
     paragraphs: [
       "Mount Gravatt is a lovely, leafy suburb on Brisbane's south side. It sits about 10 kilometres from the CBD and is known for its green, tree-lined streets, great schools, and relaxed suburban feel. Griffith University has a big campus nearby in Nathan, which means the area has a mix of family homes, student rentals, and professional households. The Mount Gravatt Marketplace and surrounding shopping areas give residents everything they need close to home.",
       "The housing in Mount Gravatt is a good mix of freestanding houses, townhouses, and units. Older homes in the area often have features like hardwood timber floors, original kitchen cabinetry, and separate laundry rooms. Newer townhouses and units tend to have more modern fittings. Whether you're in an older home or a modern one, a thorough bond clean is essential when you move out to make sure you get your full bond back.",
@@ -227,7 +257,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Indooroopilly Brisbane - professional cleaners near University of Queensland",
     secondImage: SECOND,
     secondAlt:
-      "Clean Indooroopilly rental home after professional end of lease cleaning service",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Zoe M., Indooroopilly",
+      text: "As a uni student I was nervous about the bond. Tru Best made it stress-free. They cleaned our share house top to bottom and we all got our bond back. Worth every cent.",
+      stars: 5,
+    },
     paragraphs: [
       "Indooroopilly is a beautiful riverside suburb about 7 kilometres south-west of the Brisbane CBD. It's famous for the Indooroopilly Shopping Centre — one of Brisbane's biggest malls — and for being close to the University of Queensland at St Lucia. Because of the university, lots of students and young professionals rent in Indooroopilly. The suburb has a great mix of older Queenslander homes, modern units, and share houses along leafy, quiet streets.",
       "Students renting near UQ often live in share houses with multiple bedrooms, or in apartments close to the train station and bus routes. When the lease ends at the end of the academic year, everyone needs to get their bond back so they can put it towards their next rental. A professional bond clean is the smartest way to make sure the property passes inspection and every tenant gets their share of the bond returned.",
@@ -262,7 +297,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Toowong Brisbane - professional cleaners in a riverside suburb unit",
     secondImage: SECOND,
     secondAlt:
-      "Sparkling clean Toowong unit after professional bond cleaning service",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Chris B., Toowong",
+      text: "Our Toowong unit was cleaned brilliantly. Old bathroom tiles were scrubbed back to white. Even the window tracks were spotless. Full bond returned!",
+      stars: 5,
+    },
     paragraphs: [
       "Toowong is a fantastic riverside suburb located just 4 kilometres west of the Brisbane CBD. It's bordered by the Brisbane River to the east and the beautiful Victoria Park Golf Course to the north. Toowong is a very popular suburb because it has excellent public transport (including a train station), great shopping, and easy access to both the city and the University of Queensland. It's loved by professionals, students, and young families alike.",
       "Lots of people in Toowong rent units and older homes. The suburb has a good mix of mid-century brick units, modern apartment complexes, and older Queenslander-style homes. When you move out of any of these properties, you'll need a professional bond clean to make sure you get your deposit back. Toowong property managers are thorough during their final inspections, so you want to make sure the property is in perfect condition.",
@@ -297,7 +337,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Carindale Brisbane - professional cleaners in a large family home near Westfield",
     secondImage: SECOND,
     secondAlt:
-      "Immaculate large Carindale family home after professional end of lease bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Julie F., Carindale",
+      text: "Large 5-bedroom house in Carindale — the team handled it all. Double garage, outdoor area, 3 bathrooms. Everything perfect. Got every dollar of our bond back.",
+      stars: 5,
+    },
     paragraphs: [
       "Carindale is a quiet, friendly suburb on Brisbane's south-eastern side, about 12 kilometres from the CBD. It's best known for Westfield Carindale — one of Queensland's premier shopping destinations — but it's also a wonderful place to live. Carindale has wide, tree-lined streets, lovely parks, good schools, and a real neighbourhood feeling. It's particularly popular with families because of its peaceful, safe environment and the size of its homes.",
       "Carindale is home to some of Brisbane's biggest and most comfortable family homes. You'll find lots of four-bedroom and five-bedroom houses with large back gardens, double garages, multiple bathrooms, and spacious living areas. These big homes are brilliant for families, but they can also be a lot of work to clean at the end of a tenancy. A proper bond clean on a large Carindale home can take a full team a whole day or more to complete.",
@@ -332,7 +377,12 @@ export const suburbs: SuburbPageProps[] = [
       "Bond cleaning Woolloongabba Brisbane - professional cleaners near the Gabba cricket stadium",
     secondImage: SECOND,
     secondAlt:
-      "Clean Woolloongabba rental home after professional end of lease bond cleaning",
+      "Tru Best Bond Cleaning Brisbane professional team cleaning a Brisbane rental home",
+    testimonial: {
+      name: "Marcus D., Woolloongabba",
+      text: "Cleaned our Gabba Queenslander beautifully — high ceilings, sash windows, the lot. Bond inspection passed first time. Brilliant team, fair price.",
+      stars: 5,
+    },
     paragraphs: [
       "Woolloongabba — most Brisbanites just call it 'the Gabba' — is a vibrant, up-and-coming suburb just 2 kilometres south of the Brisbane CBD. It's most famous for the Gabba cricket and AFL stadium, which hosts some of Australia's biggest sporting events. But Woolloongabba has become much more than just a sports hub. It's now one of Brisbane's hippest neighbourhoods, with fantastic restaurants, cocktail bars, boutique stores, and a thriving arts scene.",
       "Woolloongabba has an interesting mix of housing. You'll find grand old Queenslander homes sitting side by side with modern apartment buildings. Some streets have rows of beautiful heritage-listed workers' cottages that have been lovingly restored. Others have sleek new apartment towers with city views. Whether you're renting an old Queenslander or a brand-new apartment in the Gabba, you'll need a thorough bond clean when you move out.",

@@ -1,4 +1,6 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 /* =========================================================
    Tru Best Bond Cleaning Brisbane — Design Tokens (OKLCH)

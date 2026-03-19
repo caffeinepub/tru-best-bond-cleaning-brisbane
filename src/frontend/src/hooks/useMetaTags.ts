@@ -6,6 +6,7 @@ interface MetaTagsOptions {
   ogImage?: string;
   ogType?: string;
   canonical?: string;
+  keywords?: string;
 }
 
 export function useMetaTags({
@@ -14,6 +15,7 @@ export function useMetaTags({
   ogImage,
   ogType = "website",
   canonical,
+  keywords,
 }: MetaTagsOptions) {
   useEffect(() => {
     document.title = title;
@@ -30,6 +32,7 @@ export function useMetaTags({
     };
 
     setMeta("description", description);
+    if (keywords) setMeta("keywords", keywords);
     setMeta("og:title", title, true);
     setMeta("og:description", description, true);
     setMeta("og:type", ogType, true);
@@ -50,5 +53,5 @@ export function useMetaTags({
       }
       link.href = canonical;
     }
-  }, [title, description, ogImage, ogType, canonical]);
+  }, [title, description, ogImage, ogType, canonical, keywords]);
 }
